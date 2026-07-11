@@ -49,6 +49,13 @@
     "license": "CC BY 3.0 / public domain for selected icons"
   },
   {
+    "id": "feather-icons",
+    "name": "Feather Icons",
+    "website": "https://feathericons.com/",
+    "whyIncluded": "MIT-licensed SVG icon set with a complete public source archive.",
+    "license": "MIT"
+  },
+  {
     "id": "lucide",
     "name": "Lucide",
     "website": "https://lucide.dev/",
@@ -96,5 +103,19 @@
     "website": "https://remixicon.com/",
     "whyIncluded": "Open-source neutral-style SVG symbols with a complete public source archive.",
     "license": "Apache-2.0"
+  },
+  {
+    "id": "octicons",
+    "name": "Octicons",
+    "website": "https://primer.style/foundations/icons",
+    "whyIncluded": "MIT-licensed GitHub/Primer SVG icon set with a complete public source archive.",
+    "license": "MIT"
+  },
+  {
+    "id": "simple-icons",
+    "name": "Simple Icons",
+    "website": "https://simpleicons.org/",
+    "whyIncluded": "CC0 SVG brand/object symbol set with a complete public source archive.",
+    "license": "CC0-1.0"
   }
 ]

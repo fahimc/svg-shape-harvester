@@ -1,6 +1,7 @@
 export const siteModules = {
   "bootstrap-icons": () => import("./bootstrap-icons.mjs"),
   freesvg: () => import("./freesvg.mjs"),
+  "feather-icons": () => import("./feather-icons.mjs"),
   "game-icons": () => import("./game-icons.mjs"),
   heroicons: () => import("./heroicons.mjs"),
   iconoir: () => import("./iconoir.mjs"),
@@ -9,6 +10,8 @@ export const siteModules = {
   "phosphor-icons": () => import("./phosphor-icons.mjs"),
   publicdomainvectors: () => import("./publicdomainvectors.mjs"),
   "remix-icon": () => import("./remix-icon.mjs"),
+  octicons: () => import("./octicons.mjs"),
+  "simple-icons": () => import("./simple-icons.mjs"),
   svgrepo: () => import("./svgrepo.mjs"),
   "tabler-icons": () => import("./tabler-icons.mjs"),
   tibbixel: () => import("./tibbixel.mjs"),

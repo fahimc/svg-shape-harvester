@@ -4,7 +4,7 @@ Scrapers for free SVG shape, object, clip-art, and icon websites. Each source ha
 
 ## Researched Sources
 
-The project includes 14 sources:
+The project includes 17 sources:
 
 | Source | Website | Collection type | License note |
 | --- | --- | --- | --- |
@@ -15,6 +15,7 @@ The project includes 14 sources:
 | UXWing | https://uxwing.com/ | SVG icons and objects | Free personal/commercial use |
 | Tibbixel | https://tibbixel.com/ | SVG craft files | Free personal/commercial use |
 | Game-icons.net | https://game-icons.net/ | Game symbols and objects | CC BY 3.0 / some public domain |
+| Feather Icons | https://feathericons.com/ | Open-source SVG icons | MIT |
 | Lucide | https://lucide.dev/ | Open-source SVG symbols | ISC |
 | Tabler Icons | https://tabler.io/icons | Open-source SVG icons | MIT |
 | Iconoir | https://iconoir.com/ | Open-source SVG icons | MIT |
@@ -22,6 +23,8 @@ The project includes 14 sources:
 | Bootstrap Icons | https://icons.getbootstrap.com/ | Open-source SVG icons | MIT |
 | Phosphor Icons | https://phosphoricons.com/ | SVG icon family | MIT |
 | Remix Icon | https://remixicon.com/ | Neutral-style SVG symbols | Apache-2.0 |
+| Octicons | https://primer.style/foundations/icons | GitHub/Primer SVG icons | MIT |
+| Simple Icons | https://simpleicons.org/ | Brand/object SVG symbols | CC0-1.0 |
 
 ## Install
 
