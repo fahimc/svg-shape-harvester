@@ -1,0 +1,38 @@
+{
+  "name": "svg-shape-harvester",
+  "version": "1.0.0",
+  "description": "Scrapers for free SVG shape and object libraries with a unified JSON manifest.",
+  "type": "module",
+  "private": false,
+  "bin": {
+    "svg-shape-harvester": "./src/index.mjs"
+  },
+  "scripts": {
+    "scrape": "node src/index.mjs --all",
+    "scrape:sample": "node src/index.mjs --site heroicons --site freesvg --site tibbixel --site uxwing --limit 3 --page-limit 30 --out data/test-sample.json",
+    "scrape:bootstrap-icons": "node src/index.mjs --site bootstrap-icons",
+    "scrape:freesvg": "node src/index.mjs --site freesvg",
+    "scrape:game-icons": "node src/index.mjs --site game-icons",
+    "scrape:heroicons": "node src/index.mjs --site heroicons",
+    "scrape:iconoir": "node src/index.mjs --site iconoir",
+    "scrape:lucide": "node src/index.mjs --site lucide",
+    "scrape:openclipart": "node src/index.mjs --site openclipart",
+    "scrape:phosphor-icons": "node src/index.mjs --site phosphor-icons",
+    "scrape:publicdomainvectors": "node src/index.mjs --site publicdomainvectors",
+    "scrape:remix-icon": "node src/index.mjs --site remix-icon",
+    "scrape:svgrepo": "node src/index.mjs --site svgrepo",
+    "scrape:tabler-icons": "node src/index.mjs --site tabler-icons",
+    "scrape:tibbixel": "node src/index.mjs --site tibbixel",
+    "scrape:uxwing": "node src/index.mjs --site uxwing",
+    "test": "node src/index.mjs --site heroicons --limit 2 --out data/test-shapes.json"
+  },
+  "dependencies": {
+    "adm-zip": "^0.5.16",
+    "cheerio": "^1.1.2",
+    "p-limit": "^7.1.1"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "license": "MIT"
+}

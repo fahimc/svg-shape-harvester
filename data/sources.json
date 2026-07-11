@@ -1,0 +1,100 @@
+[
+  {
+    "id": "svgrepo",
+    "name": "SVG Repo",
+    "website": "https://www.svgrepo.com/",
+    "whyIncluded": "Large library of open-licensed SVG vectors and icons with direct SVG download URLs.",
+    "license": "Mixed open licenses; inspect per-shape page"
+  },
+  {
+    "id": "freesvg",
+    "name": "FreeSVG.org",
+    "website": "https://freesvg.org/",
+    "whyIncluded": "Public-domain/CC0 SVG clip art and object shapes.",
+    "license": "CC0 / public domain"
+  },
+  {
+    "id": "publicdomainvectors",
+    "name": "Public Domain Vectors",
+    "website": "https://publicdomainvectors.org/",
+    "whyIncluded": "Copyright-free vector images, including SVG downloads.",
+    "license": "Public domain"
+  },
+  {
+    "id": "openclipart",
+    "name": "Openclipart",
+    "website": "https://openclipart.org/",
+    "whyIncluded": "Free original SVG clip art with a large public-domain corpus.",
+    "license": "CC0 / public domain unless noted"
+  },
+  {
+    "id": "uxwing",
+    "name": "UXWing",
+    "website": "https://uxwing.com/",
+    "whyIncluded": "Free SVG icon/object downloads for commercial use without attribution.",
+    "license": "Free personal and commercial use; no attribution required"
+  },
+  {
+    "id": "tibbixel",
+    "name": "Tibbixel",
+    "website": "https://tibbixel.com/",
+    "whyIncluded": "Large free SVG/PNG/PDF/DXF craft-object library with personal and commercial license.",
+    "license": "Free personal and commercial use license"
+  },
+  {
+    "id": "game-icons",
+    "name": "Game-icons.net",
+    "website": "https://game-icons.net/",
+    "whyIncluded": "Game object and symbol SVGs with a complete public source archive.",
+    "license": "CC BY 3.0 / public domain for selected icons"
+  },
+  {
+    "id": "lucide",
+    "name": "Lucide",
+    "website": "https://lucide.dev/",
+    "whyIncluded": "Open-source SVG symbols and object icons with a complete public source archive.",
+    "license": "ISC"
+  },
+  {
+    "id": "tabler-icons",
+    "name": "Tabler Icons",
+    "website": "https://tabler.io/icons",
+    "whyIncluded": "Thousands of MIT-licensed SVG icons with a complete public source archive.",
+    "license": "MIT"
+  },
+  {
+    "id": "iconoir",
+    "name": "Iconoir",
+    "website": "https://iconoir.com/",
+    "whyIncluded": "Open-source SVG icon/object library with a complete public source archive.",
+    "license": "MIT"
+  },
+  {
+    "id": "heroicons",
+    "name": "Heroicons",
+    "website": "https://heroicons.com/",
+    "whyIncluded": "Hand-crafted MIT-licensed SVG shapes from Tailwind Labs.",
+    "license": "MIT"
+  },
+  {
+    "id": "bootstrap-icons",
+    "name": "Bootstrap Icons",
+    "website": "https://icons.getbootstrap.com/",
+    "whyIncluded": "Official Bootstrap open-source SVG library with over 2,000 icons.",
+    "license": "MIT"
+  },
+  {
+    "id": "phosphor-icons",
+    "name": "Phosphor Icons",
+    "website": "https://phosphoricons.com/",
+    "whyIncluded": "Flexible MIT-licensed SVG icon family with a complete public source archive.",
+    "license": "MIT"
+  },
+  {
+    "id": "remix-icon",
+    "name": "Remix Icon",
+    "website": "https://remixicon.com/",
+    "whyIncluded": "Open-source neutral-style SVG symbols with a complete public source archive.",
+    "license": "Apache-2.0"
+  }
+]
